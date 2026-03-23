@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Succé Dashboard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f1117;
+            color: #e4e4e7;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #6366f1, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            color: #71717a;
+            font-size: 1rem;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #a1a1aa;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .section-title .icon { font-size: 1.2rem; }
+
+        section { margin-bottom: 2.5rem; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1rem;
+        }
+
+        .card {
+            background: #1a1b23;
+            border: 1px solid #27272a;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .card:hover {
+            border-color: #6366f1;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(99, 102, 241, 0.12);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .card-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .card-icon.app-1 { background: #312e81; }
+        .card-icon.app-2 { background: #1e3a5f; }
+        .card-icon.app-3 { background: #14532d; }
+        .card-icon.app-4 { background: #581c87; }
+        .card-icon.doc { background: #1a3d2e; }
+
+        .card-name {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #f4f4f5;
+        }
+
+        .card-desc {
+            font-size: 0.85rem;
+            color: #71717a;
+            line-height: 1.5;
+        }
+
+        .card-url {
+            font-size: 0.75rem;
+            color: #52525b;
+            margin-top: auto;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 1rem; }
+            header h1 { font-size: 1.6rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Succé Dashboard</h1>
+        <p>Appar, verktyg och dokument samlade på ett ställe</p>
+    </header>
+
+    <section>
+        <div class="section-title"><span class="icon">&#9881;</span> Appar &amp; Verktyg</div>
+        <div class="grid">
+            <a class="card" href="https://budskap-production.up.railway.app/" target="_blank" rel="noopener">
+                <div class="card-header">
+                    <div class="card-icon app-1">&#9998;</div>
+                    <div class="card-name">Budskap</div>
+                </div>
+                <div class="card-desc">AI-driven kampanjbudskapsanalys &ndash; analyserar f&ouml;retag och genererar skr&auml;ddarsydda kampanjbudskap.</div>
+                <div class="card-url">budskap-production.up.railway.app</div>
+            </a>
+
+            <a class="card" href="https://testprojektet-production.up.railway.app/" target="_blank" rel="noopener">
+                <div class="card-header">
+                    <div class="card-icon app-2">&#128248;</div>
+                    <div class="card-name">Succ&eacute; Toolbox</div>
+                </div>
+                <div class="card-desc">Bildbearbetningsverktyg f&ouml;r marknadsf&ouml;rare &ndash; annonsformat, logotypkonvertering och f&ouml;rhandsvisning.</div>
+                <div class="card-url">testprojektet-production.up.railway.app</div>
+            </a>
+
+            <a class="card" href="https://splintzy-production.up.railway.app/" target="_blank" rel="noopener">
+                <div class="card-header">
+                    <div class="card-icon app-3">&#128202;</div>
+                    <div class="card-name">Splintzy</div>
+                </div>
+                <div class="card-desc">Marknadsanalys f&ouml;r byr&aring;er &ndash; analytics, testing och AI-drivna insikter f&ouml;r att optimera klienters n&auml;rvaro.</div>
+                <div class="card-url">splintzy-production.up.railway.app</div>
+            </a>
+
+            <a class="card" href="https://crm.succe.com/" target="_blank" rel="noopener">
+                <div class="card-header">
+                    <div class="card-icon app-4">&#128188;</div>
+                    <div class="card-name">Succ&eacute; CRM</div>
+                </div>
+                <div class="card-desc">Kundhantering och f&ouml;rs&auml;ljning f&ouml;r reklambyråer &ndash; s&auml;ljpipeline, smart email och kalender.</div>
+                <div class="card-url">crm.succe.com</div>
+            </a>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-title"><span class="icon">&#128196;</span> Google Dokument</div>
+        <div class="grid">
+            <a class="card" href="https://docs.google.com/spreadsheets/d/1AphyKBAUJGPLo3Pbojp9CFM0WlAT49w-NZCWWghXW-I/edit?gid=0#gid=0" target="_blank" rel="noopener">
+                <div class="card-header">
+                    <div class="card-icon doc">&#128179;</div>
+                    <div class="card-name">Digicard</div>
+                </div>
+                <div class="card-desc">Google Spreadsheet</div>
+                <div class="card-url">docs.google.com/spreadsheets</div>
+            </a>
+
+            <a class="card" href="https://docs.google.com/spreadsheets/d/1BJq7OL4cyyGE2Qp8ltKGkcKbA3eglaspYjp6RxUj0vk/edit?gid=423445802#gid=423445802" target="_blank" rel="noopener">
+                <div class="card-header">
+                    <div class="card-icon doc">&#128176;</div>
+                    <div class="card-name">Succ&eacute; Ekonomi</div>
+                </div>
+                <div class="card-desc">Google Spreadsheet</div>
+                <div class="card-url">docs.google.com/spreadsheets</div>
+            </a>
+
+            <a class="card" href="https://docs.google.com/spreadsheets/d/1r6TnuNsyw44-e5MEuh9dobOMMxqbHo23jIb8qReBztM/edit?gid=1223359090#gid=1223359090" target="_blank" rel="noopener">
+                <div class="card-header">
+                    <div class="card-icon doc">&#9889;</div>
+                    <div class="card-name">Succ&eacute; Optimering</div>
+                </div>
+                <div class="card-desc">Google Spreadsheet</div>
+                <div class="card-url">docs.google.com/spreadsheets</div>
+            </a>
+
+            <a class="card" href="https://docs.google.com/spreadsheets/d/1YU_iicuAI9iREjOJO6y3-ZIkaJYnxRwWEIm8VO4HGLU/edit?gid=794330206#gid=794330206" target="_blank" rel="noopener">
+                <div class="card-header">
+                    <div class="card-icon doc">&#127968;</div>
+                    <div class="card-name">BRF Guiden</div>
+                </div>
+                <div class="card-desc">Google Spreadsheet</div>
+                <div class="card-url">docs.google.com/spreadsheets</div>
+            </a>
+        </div>
+    </section>
+</body>
+</html>
